@@ -1,3 +1,5 @@
+CCPi-VirtualMachine will include all important CCPi components identified above installed from binaries and optional scripts or configuration will be made to install component from sources (if available).
+
 == Phase 1
 
 CCPi VM will be based on Scientific Linux 7 and vagrant script 
@@ -9,7 +11,10 @@ https://github.com/vais-ral/CCPi-VirtualMachine
 * source code installation clones sources from github and compiles from scratch
 * Released 12/2018 https://github.com/vais-ral/CCPi-VirtualMachine/releases/tag/v18.11
 
-== Phase 2
+== Phase 2 (draft)
+Include CCP-PETMR software.
+
+== Phase 3 (draft)
 
 CCPi VM will mount installation of CCPi software from /cvmfs
 after boot of VM all apps are available from /cvmfs/...
