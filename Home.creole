@@ -7,13 +7,14 @@ on selected OS, library versions, etc.
 Analysis and design documents:
 
 * [[CCPi 1 VM analysis]]
-** recommendation for CCPi: consider refactoring, repository naming convention, etc. 
+** recommendation: consider refactoring, repository naming convention, etc. 
 ** conclusion: CCPi-VirtualMachine will include all important CCPi components identified above installed from binaries and optional scripts or configuration will be made to install component from sources (if available).
 * [[CCPi 2 VM plan and implementation]]
 ** result: Phase 1 Released 12/2018 https://github.com/vais-ral/CCPi-VirtualMachine/releases/tag/v18.11
-** plan: consider other distribution channel: CVMFS
+** recommendation: consider other distribution channel: CVMFS
 
 Broader picture and possible enhancements:
 * [[CCPi 3 State of The Art]]
 ** conclusion: missing data management, data acquisition, grid-computing cloud-computing support? Terminology.  
+** recommendation: pick missing features into CCPi roadmap
 
