@@ -2,8 +2,7 @@ CCPi-VirtualMachine will include all important CCPi components identified above 
 
 == Phase 1
 
-CCPi VM will be based on Scientific Linux 7 and vagrant script 
-which will bootstrap installation of all modules on clean SL7 from scratch
+CCPi VM is based on Scientific Linux 7. Vagrant configuration and bootstrap script is available to install all modules on clean SL7 from scratch.
 
 https://github.com/vais-ral/CCPi-VirtualMachine
 
