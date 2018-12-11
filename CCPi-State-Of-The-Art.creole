@@ -42,5 +42,5 @@ Other identified gaps:
 * No explicit support or recommendation to handle data storage. There are support by research infrastructures (JISC,EGI,EUDAT,Zenodo,...). [2]
  
 == References
-[1] Handbook of Medical Image Processing and Analysis https://doi.org/10.1016/B978-0-12-373904-9.X0001-4
-[2] The Availability of Research Data Declines Rapidly with Article Age https://doi.org/10.1016/j.cub.2013.11.014
+* [1] Handbook of Medical Image Processing and Analysis https://doi.org/10.1016/B978-0-12-373904-9.X0001-4
+* [2] The Availability of Research Data Declines Rapidly with Article Age https://doi.org/10.1016/j.cub.2013.11.014
