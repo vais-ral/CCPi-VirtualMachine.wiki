@@ -1,6 +1,8 @@
 This is live document to summarize overview of CCPi stack, it's purpose, possible enhancements and identified gaps.
 
-Image lifecycle from CT, PETMR, MRI etc. are similar like data acquisition from other disciplines. 
+== Image Dataset Lifecycle
+CT Image dataset lifecycle from CT, PETMR, MRI etc. include these steps
+
 * Data Acquisition
 * Data Processing and Analysis
 ** Enhancement (noise reduction, image enhancements)
@@ -11,21 +13,20 @@ Image lifecycle from CT, PETMR, MRI etc. are similar like data acquisition from 
 * Data Storage
 * Data Communication
 
-CCPi contains algorithm to support processing and analysis techniques after images have been acquired and digitized.
+CCPi contains algorithm covering some of the steps above.
 
-Some CCPi modules may contain enhancements for data acquisition, in order to innovate or replace data acquisition procedure done by vendor based software.
-
-CCPi is structured into components that follows classes of processing methods mentioned above:
+CCPi is structured into components. Source codes of each component is maintained in it's own repository (except Segmentation - no open source?).
 [[component src|CCPi-components.puml]]
 
 {{http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/vais-ral/CCPi-VirtualMachine/CCPi-components.puml|CCPi component diagram}}
 
 == Activities using CCPi 
 
-Basic activity to process CT image using CCPi:
+Scientist acquires data. He then needs to write or reuse script(bash,python,matlab) to define steps transforming data, calling ccpi routines. After that he can analyse,visualize data using his preferred tool. Basic activity to process CT image using CCPi:
 [[component src|CCPi-processing.puml]]
 
 {{http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/vais-ral/CCPi-VirtualMachine/CCPi-processing.puml?v=1|CCPi component diagram}}
+
 Some of the components provide command line tools or python script which can be called from command line directly. However common use case is to write script and call CCPi routines from them pointing to data.
 
 == Summary
@@ -39,9 +40,9 @@ Open questions?
 * Is registration covered by some CCPi component?
 
 Other identified gaps:
-* Command line tool for all ccpi components? User is tight to use Python or MATLAB or C++.
-* Loosely coupled API? To be used with application in different environment Java, C#.
-* Introduce features to enable grid-computing, cloud computing? Addressed by developing CCPi-VirtualMachine. Computing on CUDA can be made available.
+* Generic command line tool for all ccpi components? User is now tight to use Python or MATLAB or C++.
+* Introduce loosely coupled API (REST-API)? To be used by Java, C#, web service .
+* Introduce features to enable and enhance CCPi on grid-computing, cloud computing? Addressed by developing CCPi-VirtualMachine. 
 * Data management? Support common practices and integrate to services provided by research infrastructures [2]
  
 == References
