@@ -4,30 +4,30 @@ This document contains baseic anaylsis of all CCPi modules, subsequent recommend
 CCPi software is maintained by CCPI group - EPSRC, STFC, University of Manchester, CoSeC [[http://www.ccpi.ac.uk]].
  [[Preprocesing| https://github.com/vais-ral/CCPi-PreProcessing ]]
 Current modules are maintained by various distinguished repositories in github:
-|= module (link to source code) |= description |= documentation |= release |
-| [[Preprocesing|https://github.com/vais-ral/CCPi-PreProcessing]] | Beam hardening removal algorithms for Xray tomography | https://cil.readthedocs.io/en/latest/preprocessing.html | https://github.com/vais-ral/CCPi-PreProcessing/releases/tag/v0.9 conda ?? |
-| [[Reconstruction|https://github.com/vais-ral/CCPi-Reconstruction]] |  This repository has the code for iterative reconstruction. CGLS, SIRT, MLEM. | link missing in source code https://cil.readthedocs.io/en/latest/reconstruction.html | https://github.com/vais-ral/CCPi-Reconstruction/releases/tag/v0.9 conda 0.10? | |
-| Segmentation - no sources? | Segmentation is the process from which, given a 3 dimensional dataset (volume), surfaces in the volume are found at a specific value. Such surfaces are also called isosurfaces. | https://cil.readthedocs.io/en/latest/segmentation.html | conda build |
-| [[Quantification|https://github.com/vais-ral/CCPi-Quantification]] |  CCPi Quantification codes are only available as binary distribution.??? | https://cil.readthedocs.io/en/latest/quantification.html| https://github.com/vais-ral/CCPi-Quantification/releases/tag/v0.9 and conda ?? |
-| [[CILViewer|https://github.com/vais-ral/CILViewer]]  | A simple Viewer for 3D data built with VTK and Python. | https://cil.readthedocs.io/en/latest/viewer.html | https://github.com/vais-ral/CILViewer/releases/tag/v0.9 |
-| [[Regularisation Toolkit|https://github.com/vais-ral/CCPi-Regularisation-Toolkit]] | The CCPi-RGL software provides 2D/3D and multi-channel regularisation strategies to ensure better performance of IIR methods. | only README in source code, link to journal article | https://github.com/vais-ral/CCPi-Regularisation-Toolkit/releases/tag/v0.10.0, conda release 0.10.2 |
-| [[Virtual Machine|https://github.com/vais-ral/CCPi-VirtualMachine]] |  VM templates - for vagrant or bootstraping VM from scratch SL7,Centos7 | only README in source code |
-| [[FrameworkPlugins|https://github.com/vais-ral/CCPi-FrameworkPlugins]] | ???? |
-| [[Framework|https://github.com/vais-ral/CCPi-Framework]] |  Basic Python Framework for CIL  | doc in README of github | https://github.com/vais-ral/CCPi-Framework/releases/tag/v0.10.0 |
-| [[astra|https://github.com/vais-ral/CCPi-astra]] |  A collection of Python binding for the Astra-Toolbox in the CCPi chain. | no docs at all | https://github.com/vais-ral/CCPi-astra/releases/tag/v0.10.0 |
-| [[Apps|https://github.com/vais-ral/CCPi-Apps]] | Simpleflex, Viewer with three different displays of the data. Main 2D slice representation, 3D view with slice and segmentation and a contour tree. Slice Viewer, Simple QT wrapping of the basic viewer with load and save toolbar items to assist in loading files. | no docs | no releases |
+
+* [[Preprocesing|https://github.com/vais-ral/CCPi-PreProcessing]] | Beam hardening removal algorithms for Xray tomography | https://cil.readthedocs.io/en/latest/preprocessing.html | https://github.com/vais-ral/CCPi-PreProcessing/releases/tag/v0.9 conda ?? |
+* [[Reconstruction|https://github.com/vais-ral/CCPi-Reconstruction]] |  This repository has the code for iterative reconstruction. CGLS, SIRT, MLEM. | link missing in source code https://cil.readthedocs.io/en/latest/reconstruction.html | https://github.com/vais-ral/CCPi-Reconstruction/releases/tag/v0.9 conda 0.10? | |
+* Segmentation - no sources? | Segmentation is the process from which, given a 3 dimensional dataset (volume), surfaces in the volume are found at a specific value. Such surfaces are also called isosurfaces. | https://cil.readthedocs.io/en/latest/segmentation.html | conda build |
+* [[Quantification|https://github.com/vais-ral/CCPi-Quantification]] |  CCPi Quantification codes are only available as binary distribution.??? | https://cil.readthedocs.io/en/latest/quantification.html| https://github.com/vais-ral/CCPi-Quantification/releases/tag/v0.9 and conda ?? |
+* [[CILViewer|https://github.com/vais-ral/CILViewer]]  | A simple Viewer for 3D data built with VTK and Python. | https://cil.readthedocs.io/en/latest/viewer.html | https://github.com/vais-ral/CILViewer/releases/tag/v0.9 |
+* [[Regularisation Toolkit|https://github.com/vais-ral/CCPi-Regularisation-Toolkit]] | The CCPi-RGL software provides 2D/3D and multi-channel regularisation strategies to ensure better performance of IIR methods. | only README in source code, link to journal article | https://github.com/vais-ral/CCPi-Regularisation-Toolkit/releases/tag/v0.10.0, conda release 0.10.2 |
+* [[Virtual Machine|https://github.com/vais-ral/CCPi-VirtualMachine]] |  VM templates - for vagrant or bootstraping VM from scratch SL7,Centos7 | only README in source code |
+* [[FrameworkPlugins|https://github.com/vais-ral/CCPi-FrameworkPlugins]] | ???? |
+* [[Framework|https://github.com/vais-ral/CCPi-Framework]] |  Basic Python Framework for CIL  | doc in README of github | https://github.com/vais-ral/CCPi-Framework/releases/tag/v0.10.0 |
+* [[astra|https://github.com/vais-ral/CCPi-astra]] |  A collection of Python binding for the Astra-Toolbox in the CCPi chain. | no docs at all | https://github.com/vais-ral/CCPi-astra/releases/tag/v0.10.0 |
+* [[Apps|https://github.com/vais-ral/CCPi-Apps]] | Simpleflex, Viewer with three different displays of the data. Main 2D slice representation, 3D view with slice and segmentation and a contour tree. Slice Viewer, Simple QT wrapping of the basic viewer with load and save toolbar items to assist in loading files. | no docs | no releases |
 
 === other repositories
 
-| https://github.com/vais-ral/NikonCT | some .NET (C#) code, no docs, no clue |
-| https://github.com/vais-ral/NikonCT-Tutorial1 |
-| https://github.com/vais-ral/NikonCT-Tutorial2 |
-| https://github.com/vais-ral/NikonCT-Tutorial3 |
-| https://github.com/vais-ral/VirtualTomoInstrument | Virtual Tomography Instrument hall is a VR project to demonstrate a Tomography experiment hall. | | |
-| https://github.com/vais-ral/SliceOPy | no description docs or release | | |
-| https://github.com/vais-ral/CCPi-ML | A collection of machine learning projects. | probably self descriptive source codes | no release |
-| https://github.com/vais-ral/WorkExperience | probably some demo code and data, worth to include to some demo or test | no docs | no release |
-| https://github.com/vais-ral/presentation-template | template | |
+* https://github.com/vais-ral/NikonCT | some .NET (C#) code, no docs, no clue |
+* https://github.com/vais-ral/NikonCT-Tutorial1 |
+* https://github.com/vais-ral/NikonCT-Tutorial2 |
+* https://github.com/vais-ral/NikonCT-Tutorial3 |
+* https://github.com/vais-ral/VirtualTomoInstrument | Virtual Tomography Instrument hall is a VR project to demonstrate a Tomography experiment hall. | | |
+* https://github.com/vais-ral/SliceOPy | no description docs or release | | |
+* https://github.com/vais-ral/CCPi-ML | A collection of machine learning projects. | probably self descriptive source codes | no release |
+* https://github.com/vais-ral/WorkExperience | probably some demo code and data, worth to include to some demo or test | no docs | no release |
+* https://github.com/vais-ral/presentation-template | template | |
 
 === summary
 
