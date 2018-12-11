@@ -1,0 +1,38 @@
+Image lifecycle from CT, PETMR, MRI etc. are similar like data acquisition from other disciplines. 
+* Data Acquisition
+* Data Processing and Analysis
+** Enhancement (noise reduction, image enhancements)
+** Segmentation (determine surfaces and boundaries from volumes)
+** Quantification (measure,calculate sizes,volumes)
+** Registration (combinig images from multiple techniques)
+** Visualization
+* Data Storage
+* Data Communication
+
+CCPi contains algorithm to support processing and analysis techniques after images have been acquired and digitized.
+
+Some CCPi modules may contain enhancements for data acquisition, in order to innovate or replace data acquisition procedure done by vendor based software.
+
+CCPi is structured into components that follows classes of processing methods mentioned above:
+[[component src|CCPi-components.puml]]
+
+{{http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/vais-ral/CCPi-VirtualMachine/CCPi-components.puml|CCPi component diagram}}
+
+== Activities using CCPi 
+
+Basic activity to process CT image using CCPi:
+[[component src|CCPi-processing.puml]]
+
+{{http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/vais-ral/CCPi-VirtualMachine/CCPi-processing.puml?v=1|CCPi component diagram}}
+
+
+
+
+== Summary
+
+* Is there published image life cycle? Probably it's shared among CT, PET-CT and MRI techniques and similar to biomedical image published in a book [1|https://doi.org/10.1016/B978-0-12-373904-9.X0001-4].
+* Does CCPi contain methods to support/enhance data acquisition? Which tools?
+* Where belongs reconstruction? Registration?
+* Where belongs regularization? Enhancement?
+* Where belongs preprocessing? Enhancement?
+* CCPi doesn't seem to

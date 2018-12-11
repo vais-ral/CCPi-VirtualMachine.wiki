@@ -3,12 +3,14 @@ node computation_node {
     
 component CCPi
 }
-file raw_data
+file raw_data 
 file processed_data
+file processing_script <<Python>>
 actor Scientist
 Scientist -r-> raw_data: acquires
-Scientist -d-> CCPi :  Process CT images\n for further analysis
+Scientist -d-> processing_script: defines steps\n to transform data\n and which routine to call
+processing_script -d-> CCPi :  calls ccpi\n library routine\nalgorithms
 CCPi -l-> processed_data
-CCPi <-u- raw_data
-Scientist -d-> processed_data: analyses
+CCPi <-u- raw_data 
+Scientist -d-> processed_data: analyses\nvisualizes
 @enduml
