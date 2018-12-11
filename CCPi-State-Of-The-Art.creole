@@ -5,7 +5,7 @@ Image lifecycle from CT, PETMR, MRI etc. are similar like data acquisition from 
 ** Enhancement (noise reduction, image enhancements)
 ** Segmentation (determine surfaces and boundaries from volumes)
 ** Quantification (measure,calculate sizes,volumes)
-** Registration (combinig images from multiple techniques)
+** Registration (combining images acquired by multiple techniques/methods)
 ** Visualization
 * Data Storage
 * Data Communication
@@ -25,12 +25,22 @@ Basic activity to process CT image using CCPi:
 [[component src|CCPi-processing.puml]]
 
 {{http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/vais-ral/CCPi-VirtualMachine/CCPi-processing.puml?v=1|CCPi component diagram}}
+Some of the components provide command line tools or python script which can be called from command line directly. However common use case is to write script and call CCPi routines from them pointing to data.
 
 == Summary
+Open questions?
 
-* Is there published image life cycle? Probably it's shared among CT, PET-CT and MRI techniques and similar to biomedical image published in a book [1|https://doi.org/10.1016/B978-0-12-373904-9.X0001-4].
-* Does CCPi contain methods to support/enhance data acquisition? Which tools?
-* Where belongs reconstruction? Registration?
+* Is there domain specific image life cycle for CT? Assuming it's same regardless of technique or purpose. Medical imaging processing and analysis is covered in book [1] which might be also the case for CT in general?
+* Does CCPi contain techniques, tools to support/enhance methods for data acquisition? Which tools?
+* Where belongs reconstruction? Enhancement?
 * Where belongs regularization? Enhancement?
 * Where belongs preprocessing? Enhancement?
-* CCPi doesn't seem to
+* Is registration covered by some CCPi component?
+
+Other identified gaps:
+* Command line tool for all ccpi components? User is now tight to use python.
+* No explicit support or recommendation to handle data storage. There are support by research infrastructures (JISC,EGI,EUDAT,Zenodo,...). [2]
+ 
+== References
+* [1] Handbook of Medical Image Processing and Analysis https://doi.org/10.1016/B978-0-12-373904-9.X0001-4
+* [2] The Availability of Research Data Declines Rapidly with Article Age https://doi.org/10.1016/j.cub.2013.11.014
