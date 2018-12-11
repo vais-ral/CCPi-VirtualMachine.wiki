@@ -18,3 +18,6 @@ Broader picture and possible enhancements:
 ** conclusion: missing data management, data acquisition, grid-computing cloud-computing support? Terminology.  
 ** recommendation: pick missing features into CCPi roadmap
 
+
+* [[CCPi 4 Building and Releasing]]
+** conda build and configuration in Jenkins
