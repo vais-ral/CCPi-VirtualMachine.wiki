@@ -1,5 +1,5 @@
-This document contains baseic anaylsis of all CCPi modules, subsequent recommended actions are 
-== CCPi modules analysis
+This document contains basic analysis of all CCPi modules, subsequent recommended actions are bellow
+== CCPi modules
 
 CCPi software is maintained by CCPI group - EPSRC, STFC, University of Manchester, CoSeC [[http://www.ccpi.ac.uk]].
  [[Preprocesing| https://github.com/vais-ral/CCPi-PreProcessing ]]
@@ -33,7 +33,12 @@ Current modules are maintained by various distinguished repositories in github:
 
 Important repositories are probably all in first table except CCPi-astra, FrameworkPlugins and Apps. Source codes are not provided for all modules. Binaries are distributed via: conda channel {{{ccpi}}} or `ccpi`
 
-== Recommendation
-* have all repo with ccpi framework libraries with CCPi prefix. 
-* have all repo with demo and other stuff without CCPi prefix, consider other prefix or leave it ad-hoc. Choose more descriptive name rather than e.g. 'WorkExperience', use accronym e.g. 'we' as prefix: plugin-[name] demo-[name] tutorial-[name] we-[name] 
-* Consider umbrella library e.g. CCPi-Framework
+=== Some identified challenges
+* consider refactoring structure of each repository (Wrappers, Core, ... are not common place to store sources and configuration scripts together). 
+* consider to have convention for README should contain brief description, very brief instruction how to install and use the package and link to comprehensive documentation or article - if exists.
+* consider naming convention. Some have CCPi- prefix, some demo and other stuff are without CCPi prefix
+* CCPi can be as organization (multiple members can be delegated to have contributor or admin rights)
+
+== Conclusion for VM
+
+CCPi-VirtualMachine will include all important CCPi components identified above installed from binaries and optional scripts or configuration will be made to install component from sources (if available).
