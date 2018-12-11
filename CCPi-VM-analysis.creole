@@ -18,7 +18,7 @@ Current modules are maintained by various distinguished repositories in github:
 | [[https://github.com/vais-ral/CCPi-astra|astra]] |  A collection of Python binding for the Astra-Toolbox in the CCPi chain. | no docs at all | https://github.com/vais-ral/CCPi-astra/releases/tag/v0.10.0 |
 | [[https://github.com/vais-ral/CCPi-Apps|Apps]] | Simpleflex, Viewer with three different displays of the data. Main 2D slice representation, 3D view with slice and segmentation and a contour tree. Slice Viewer, Simple QT wrapping of the basic viewer with load and save toolbar items to assist in loading files. | no docs | no releases |
 
-==== other repositories =====
+=== other repositories
 
 | https://github.com/vais-ral/NikonCT | some .NET (C#) code, no docs, no clue |
 | https://github.com/vais-ral/NikonCT-Tutorial1 |
@@ -30,6 +30,6 @@ Current modules are maintained by various distinguished repositories in github:
 | https://github.com/vais-ral/WorkExperience | probably some demo code and data, worth to include to some demo or test | no docs | no release |
 | https://github.com/vais-ral/presentation-template | template | |
 
-==== summary ====
+=== summary
 
-Source codes are not provided open for all modules. Binaries are distributed via: conda channel ''ccpi''
+Important repositories are probably all in first table except CCPi-astra, FrameworkPlugins and Apps. Source codes are not provided for all modules. Binaries are distributed via: conda channel ''ccpi''
