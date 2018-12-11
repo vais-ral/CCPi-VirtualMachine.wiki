@@ -26,9 +26,6 @@ Basic activity to process CT image using CCPi:
 
 {{http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/wiki/vais-ral/CCPi-VirtualMachine/CCPi-processing.puml?v=1|CCPi component diagram}}
 
-
-
-
 == Summary
 
 * Is there published image life cycle? Probably it's shared among CT, PET-CT and MRI techniques and similar to biomedical image published in a book [1|https://doi.org/10.1016/B978-0-12-373904-9.X0001-4].
