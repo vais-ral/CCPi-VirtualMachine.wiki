@@ -38,8 +38,10 @@ Open questions?
 * Is registration covered by some CCPi component?
 
 Other identified gaps:
-* Command line tool for all ccpi components? User is now tight to use python.
-* No explicit support or recommendation to handle data storage. There are support by research infrastructures (JISC,EGI,EUDAT,Zenodo,...). [2]
+* Command line tool for all ccpi components? User is tight to use Python or MATLAB or C++.
+* Loosely coupled API? To be used with application in different environment Java, C#.
+* Introduce features to enable grid-computing, cloud computing? Addressed by developing CCPi-VirtualMachine. Computing on CUDA can be made available.
+* Data management? Support common practices and integrate to services provided by research infrastructures [2]
  
 == References
 * [1] Handbook of Medical Image Processing and Analysis https://doi.org/10.1016/B978-0-12-373904-9.X0001-4
