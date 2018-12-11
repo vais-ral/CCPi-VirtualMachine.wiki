@@ -31,7 +31,7 @@ Basic activity to process CT image using CCPi:
 
 == Summary
 
-* Is there published image life cycle? Probably it's shared among CT, PET-CT and MRI techniques and similar to biomedical image published in a book [1|https://doi.org/10.1016/B978-0-12-373904-9.X0001-4].
+* Is there published image life cycle? Probably it's shared among CT, PET-CT and MRI techniques and similar to biomedical image published in a book [[1|https://doi.org/10.1016/B978-0-12-373904-9.X0001-4]].
 * Does CCPi contain methods to support/enhance data acquisition? Which tools?
 * Where belongs reconstruction? Registration?
 * Where belongs regularization? Enhancement?
