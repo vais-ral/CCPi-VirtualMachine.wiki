@@ -1,3 +1,7 @@
-Example UML diagram
+Components in CCPi suite:
 
-{{http://www.plantuml.com/plantuml/proxy?src=https://raw.github.com/plantuml/plantuml-server/master/src/main/webapp/resource/test2diagrams.txt|test2diagrams}}
+{{http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/vais-ral/CCPi-VirtualMachine.wiki/master/CCPi-components.puml|CCPi component diagram}}
+
+Basic activity to process CT image:
+
+{{http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/vais-ral/CCPi-VirtualMachine.wiki/master/CCPi-processing.puml|CCPi component diagram}}

@@ -1,0 +1,59 @@
+@startuml ccpi_components
+package "CCPi" {
+
+component reg [
+    **Regularization Toolkit**
+    <<Container: Conda(Python,Matlab,C)>>
+
+    2D/3D and multi-channel 
+    regularisation strategies 
+    for performance of IIR methods
+    
+]
+
+component pre [
+    **Preprocessing**
+    <<Container: Conda(Python)>>
+
+    Beam hardening removal 
+    algorithms for Xray tomography    
+]
+
+component rec [
+    **Reconstruction**
+    <<Container: Conda(Python)>>
+
+     iterative reconstruction
+     algorithm CGLS, SIRT, MLEM
+]
+
+component seg [
+    **Segmentation**
+    <<Container: Conda(Python)>>
+
+    algorithms to found surfaces 
+    (isosurfaces) from 
+    volumes (3 dimensional 
+    dataset) 
+]
+
+component qua [
+    **Quantification**
+    <<Container: Conda(Python)>>
+
+    algorithm to measure and calculate
+    sizes, volumes and other quantities
+]
+
+component vie [
+    **Viewer**
+    <<Container: Conda(Python)>>
+
+    3D data viewer
+]
+
+}
+
+
+
+@enduml

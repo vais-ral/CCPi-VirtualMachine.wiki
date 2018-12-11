@@ -1,0 +1,14 @@
+@startuml processing
+node computation_node {
+    
+component CCPi
+}
+file raw_data
+file processed_data
+actor Scientist
+Scientist -r-> raw_data: acquires
+Scientist -d-> CCPi :  Process CT images\n for further analysis
+CCPi -l-> processed_data
+CCPi <-u- raw_data
+Scientist -d-> processed_data: analyses
+@enduml
