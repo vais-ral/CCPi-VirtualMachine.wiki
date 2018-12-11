@@ -1,0 +1,26 @@
+= CCPi VM design and implementation
+
+== Phase 1
+
+CCPi VM will be based on Scientific Linux 7 and vagrant script 
+which will bootstrap installation of all modules on clean SL7 from scratch
+
+https://github.com/vais-ral/CCPi-VirtualMachine
+
+* binary installation uses conda to install binary distribution into VM
+* source code installation clones sources from github and compiles from scratch
+* Released 12/2018 https://github.com/vais-ral/CCPi-VirtualMachine/releases/tag/v18.11
+
+== Phase 2
+
+CCPi VM will mount installation of CCPi software from /cvmfs
+after boot of VM all apps are available from /cvmfs/...
+
+* needs to establish cvmfs repository for ccpi software
+* do some manual or automatic build and release process to upload to repository
+* postponed
+
+
+
+
+

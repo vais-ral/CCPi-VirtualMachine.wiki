@@ -1,0 +1,11 @@
+= CCPI Virtual Machine 
+
+This wiki is intended to include analysis and design documentation
+for developing CCPi Virtual Machine (VM).
+
+CCPi VM will bring exemplar configuration with all software installed 
+on selected OS, library versions, etc.
+
+Analysis and design documents:
+* [[CCPi VM analysis]]
+* [[CCPi VM design and implementation]]
