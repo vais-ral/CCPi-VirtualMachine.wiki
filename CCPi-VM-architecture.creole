@@ -1,7 +1,9 @@
 Components in CCPi suite:
+[component src|CCPi-components.puml]
 
 {{http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/vais-ral/CCPi-VirtualMachine.wiki/master/CCPi-components.puml|CCPi component diagram}}
 
 Basic activity to process CT image:
+[component src|CCPi-processing.puml]
 
 {{http://www.plantuml.com/plantuml/proxy?src=https://raw.githubusercontent.com/vais-ral/CCPi-VirtualMachine.wiki/master/CCPi-processing.puml|CCPi component diagram}}
