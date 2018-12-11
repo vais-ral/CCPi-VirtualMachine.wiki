@@ -5,6 +5,10 @@ CCPi VM will bring exemplar configuration with all software installed
 on selected OS, library versions, etc.
 
 Analysis and design documents:
-* [[CCPI State of The Art]]
-* [[CCPi VM analysis]]
-* [[CCPi VM design and implementation]]
+
+* [[CCPi 1 VM analysis]]
+* [[CCPi 2 VM plan and implementation]]
+
+Broader picture and possible enhancements:
+* [[CCPi 3 State of The Art]]
+
