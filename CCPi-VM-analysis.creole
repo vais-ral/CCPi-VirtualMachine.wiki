@@ -3,7 +3,7 @@
 == Phase 1 - CCPi modules analysis
 
 CCPi software is maintained by CCPI group - EPSRC, STFC, University of Manchester, CoSeC [[http://www.ccpi.ac.uk]].
- [[ https://github.com/vais-ral/CCPi-PreProcessing | Preprocesing ]]
+ [[Preprocesing| https://github.com/vais-ral/CCPi-PreProcessing ]]
 Current modules are maintained by various distinguished repositories in github:
 |= module (link to source code) |= description |= documentation |= release |
 | [[ https://github.com/vais-ral/CCPi-PreProcessing | Preprocesing ]] | Beam hardening removal algorithms for Xray tomography | [[https://cil.readthedocs.io/en/latest/preprocessing.html|cil.readthedocs.io/...]] | [[https://github.com/vais-ral/CCPi-PreProcessing/releases/tag/v0.9|v0.9 on github]] conda ?? |
