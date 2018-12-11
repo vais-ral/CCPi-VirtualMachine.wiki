@@ -7,7 +7,9 @@ on selected OS, library versions, etc.
 Analysis and design documents:
 
 * [[CCPi 1 VM analysis]]
+** conclusion: CCPi-VirtualMachine will include all important CCPi components identified above installed from binaries and optional scripts or configuration will be made to install component from sources (if available).
 * [[CCPi 2 VM plan and implementation]]
+** result: Phase 1 Released 12/2018 https://github.com/vais-ral/CCPi-VirtualMachine/releases/tag/v18.11
 
 Broader picture and possible enhancements:
 * [[CCPi 3 State of The Art]]
