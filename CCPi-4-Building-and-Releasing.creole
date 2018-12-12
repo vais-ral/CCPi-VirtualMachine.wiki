@@ -30,3 +30,8 @@ anaconda -v -t [token] upload /home/jenkins/conda-bld/linux-64/ccpi-regulariser-
 * module loaded in parent script may not be available in children script - environment?
 * jobs are made on Ubuntu and sometimes in SL7 - SL7 doesn't have some modules. 
 * current build on master fails - made changes in dev-jenkins branch in order to pass tests.
+
+=== Conclusion
+* describe conda build and configuration in Jenkins
+* reuse build scripts in CCPi VM (from sources option)
+* analyse existing unit tests, add new one. Integrate into automatic build
