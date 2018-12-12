@@ -17,3 +17,4 @@ Broader picture of CCPi and possible enhancements:
 * [[CCPi 4 Building and Releasing]]
 ** describe conda build and configuration in Jenkins
 ** reuse build scripts in CCPi VM (from sources option)
+** analyse existing unit tests, add new one. Integrate into automatic build
