@@ -1,11 +1,8 @@
-This wiki is intended to include analysis and design documentation
-for developing CCPi Virtual Machine (VM) and to recommend enhancement for CCPi itself towards identified topics.
+This wiki is intended as a draft analysis, design and recommendation for developing CCPi Virtual Machine (VM) and CCPi framework and related components as a whole in order to deliver efficient environment in VM and probably in other identified environments.
 
-CCPi VM will bring exemplar configuration with all software installed 
-on selected OS, library versions, etc.
+CCPi VM brings exemplar configuration with all software installed on selected OS, library versions, etc. without hassle to install and configure it on your host machine.
 
-Analysis and design documents:
-
+VM analysis and design documents:
 * [[CCPi 1 VM analysis]]
 ** recommendation: consider refactoring, repository naming convention, etc. 
 ** conclusion: CCPi-VirtualMachine will include all important CCPi components identified above installed from binaries and optional scripts or configuration will be made to install component from sources (if available).
@@ -13,11 +10,10 @@ Analysis and design documents:
 ** result: Phase 1 Released 12/2018 https://github.com/vais-ral/CCPi-VirtualMachine/releases/tag/v18.11
 ** recommendation: consider other distribution channel: CVMFS
 
-Broader picture and possible enhancements:
+Broader picture of CCPi and possible enhancements:
 * [[CCPi 3 State of The Art]]
 ** conclusion: missing data management, data acquisition, grid-computing cloud-computing support? Terminology.  
 ** recommendation: pick missing features into CCPi roadmap
-
-
 * [[CCPi 4 Building and Releasing]]
-** conda build and configuration in Jenkins
+** describe conda build and configuration in Jenkins
+** reuse build scripts in CCPi VM (from sources option)
