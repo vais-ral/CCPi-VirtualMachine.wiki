@@ -4,15 +4,15 @@ CCPi VM brings exemplar configuration with all software installed on selected OS
 
 VM analysis and design documents:
 * [[CCPi 1 VM analysis]]
-** recommendation: consider refactoring, repository naming convention, etc. 
+** recommendation: consider refactoring (systematic approach in directory structure in git repositories), repository naming convention (some have ccpi prefix, some doesn't), etc. 
 ** conclusion: CCPi-VirtualMachine will include all important CCPi components identified above installed from binaries and optional scripts or configuration will be made to install component from sources (if available).
 * [[CCPi 2 VM plan and implementation]]
 ** result: Phase 1 Released 12/2018 https://github.com/vais-ral/CCPi-VirtualMachine/releases/tag/v18.11
-** recommendation: consider other distribution channel: CVMFS
+** recommendation: consider other distribution channel than `conda`, e.g. CernVM-FS
 
 Broader picture of CCPi and possible enhancements:
 * [[CCPi 3 State of The Art]]
-** conclusion: missing data management, data acquisition, grid-computing cloud-computing support? Terminology.  
+** conclusion: missing data management, data acquisition, grid-computing cloud-computing support? Some terminology different from other image processing disciplines.  
 ** recommendation: pick missing features into CCPi roadmap
 * [[CCPi 4 Building and Releasing]]
 ** describe conda build and configuration in Jenkins
