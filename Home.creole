@@ -19,3 +19,4 @@ Broader picture of CCPi and possible enhancements:
 ** describe conda build and configuration in Jenkins
 ** reuse build scripts in CCPi VM (from sources option)
 ** analyse existing unit tests, add new one. Integrate into automatic build
+** automatic build when new commit appears in master branch of git repository.
