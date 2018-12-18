@@ -20,3 +20,10 @@ Broader picture of CCPi and possible enhancements:
 ** reuse build scripts in CCPi VM (from sources option)
 ** analyse existing unit tests, add new one. Integrate into automatic build
 ** automatic build when new commit appears in master branch of git repository.
+* [[CCPi-5-Unit-Testing]]
+** keep/move multiple unit test file into /test directory, 
+** call unit tests from run_tests.py, 
+** automate/include tests in conda-build process - run_tests.py in recipe directory
+** preprocessing -create new run_tests, from existing demo code
+** quantification - create run_tests, call existing tests from it
+** reconstruction - create run_tests, call existing tests from it
