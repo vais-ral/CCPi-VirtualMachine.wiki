@@ -29,6 +29,12 @@ Scientist acquires data. He then needs to write or reuse script(bash,python,matl
 
 Some of the components provide command line tools or python script which can be called from command line directly. However common use case is to write script and call CCPi routines from them pointing to data.
 
+Current components of core imaging library (CIL) having each component loosely coupled by the result data produced by some other components described at http://www.ccpi.ac.uk/CIL and at following diagram:
+{{https://www.ccpi.ac.uk/sites/www.ccpi.ac.uk/files/pictures/CIL.png}}
+
+ 
+
+
 == Summary
 Open questions?
 
