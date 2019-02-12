@@ -13,7 +13,7 @@ VM analysis and design documents:
 Broader picture of CCPi and possible enhancements:
 * [[CCPi 3 State of The Art]]
 ** conclusion: missing data management, data acquisition, grid-computing cloud-computing support? Some terminology different from other image processing disciplines.  
-** recommendation: establish CCPi roadmap and pick missing features there, a lot of missing gaps can be implemented by just documenting the steps using existing tools as new tutorials or chapters in documentation (https://cil.readthedocs.io/en/latest/) or as interactive notebooks (example jupyter nb in https://github.com/vais-ral/CCPi-VirtualMachine/tree/master/notebooks )
+** recommendation: include data management, storage communication into CCPi roadmap, a lot of missing gaps can be implemented by just documenting the steps using existing tools, scientific infrastructure etc. as a recommendation, tutorials or chapters in documentation (https://cil.readthedocs.io/en/latest/) or as interactive notebooks (example jupyter nb in https://github.com/vais-ral/CCPi-VirtualMachine/tree/master/notebooks )
 
 * [[CCPi 4 Building and Releasing]]
 ** describe conda build and configuration in Jenkins
